@@ -1,0 +1,15 @@
+node_modules/
+client/dist/
+client/dist-cvm/
+client/.tsbuildinfo.client
+server/dist/
+server/.tsbuildinfo.server
+app.db
+app.db-shm
+app.db-wal
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+.env
+.env.*

@@ -1,0 +1,22 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    {
+      "id": "zhong-zhuan-zhan-qian-dao-daily-refresh",
+      "action": "refreshDaily",
+      "schedule": "daily 00:05 Asia/Shanghai"
+    }
+  ],
+  "name": "中转站签到",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "zhong-zhuan-zhan-qian-dao",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ],
+  "widgets": [
+    { "id": "today", "name": "今日签到", "refreshMinutes": 30 }
+  ]
+}
